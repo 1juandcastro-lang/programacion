@@ -1,7 +1,19 @@
 """datos de un estudiante """
 
 nombre = input("Ingrese su nombre: ")
-edad = int(input("Ingrese su edad: "))
+
+edad_valida = False
+
+while not edad_valida:
+      try:
+            edad = int(input("Ingrese su edad:"))
+            if edad >= 0:
+                  edad_valida = True
+            else: 
+                  print("La edad no puede ser negativa.")
+      except ValueError:
+            print("Debe introducir un número entero.")
+
 anio = (edad + 1)
 nota1=float(input("Ingrese su nota: ").replace(",", "."))
 nota2 =float(input("Ingrese su nota: ").replace(",", "."))
