@@ -25,6 +25,8 @@ Personas en la sala: 1
 Opción: 1
 Personas en la sala: 2
 
+"Repostorio del modulo de Programacion" 
+
 1. Entra  2. Sale  0. Terminar
 Opción: 1
 Aforo completo.
